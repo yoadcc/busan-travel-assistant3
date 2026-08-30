@@ -1,5 +1,5 @@
 // =============================================================
-// data.js — 釜山旅遊特助：靜態資料 (2026/09/11 ~ 09/16 修改版0822)
+// data.js — 釜山旅遊特助：靜態資料 (2026/09/11 ~ 09/16 修改版20260830)
 // 包含：hotelData（飯店）、itineraryData（6 天行程）、shoppingGuideData（買衣服指南）、travelPrepData（行前筆記）
 // =============================================================
 
@@ -13,7 +13,7 @@ const hotelData = {
   day2: {
     name: "廣安里：H Avenue Gwangalli Beach 廣安里海灘飯店 🏨",
     address: "부산 수영구 광안해변로278번길 42 B동 9층",
-    note: "【換飯店提醒】今日從西面 Arban 退房，行李使用 Zimcarry 寄送，移防至廣安里海灘飯店（連住 4 晚至 9/16）！"
+    note: "【換飯店提醒】今日從西面 Arban 退房，行李使用 Zimcarry 寄送，移防至廣安里海灘飯店（連住 4 晚至 9/16）！飯店對面即有「BLUE LAB」藥局（블루랩약국，南川海邊路 38 號），2F 提供免費肌膚檢測與現場退稅（營業時間 10:00-23:00）。"
   },
   day3: {
     name: "廣安里：H Avenue Gwangalli Beach 廣安里海灘飯店 🏨",
@@ -482,13 +482,26 @@ const itineraryData = {
       "costLabel": "人蔘雞晚餐"
     },
     {
-      "id": "spot-15",
+      "id": "spot-14-4",
       "timeStart": "20:00",
-      "timeEnd": "20:30",
+      "timeEnd": "21:30",
+      "title": "採買：樂天超市光復店 (Lotte Mart Gwangbok) 🛒",
+      "desc": "地鐵南浦站 8 號出口，大型超市採買各類韓國零食、泡麵、伴手禮與生活雜貨！",
+      "address": "부산 중구 중앙대로 2 (롯데마트 광복점)",
+      "note": "【營業與公休】地鐵南浦站 8 號出口，營業時間 10:00 - 23:00。固定每月第二、第四個週一為公休日（9/13 週日正常營業）！現場可直接辦理退稅。",
+      "mapLinkKakao": "https://map.kakao.com/link/search/부산 중구 중앙대로 2",
+      "mapLinkNaver": "https://map.naver.com/v5/search/부산 중구 중앙대로 2",
+      "estimatedCost": 40000,
+      "costLabel": "超市零食伴手禮採買"
+    },
+    {
+      "id": "spot-15",
+      "timeStart": "21:30",
+      "timeEnd": "22:00",
       "title": "回程：南浦洞 ➔ 廣安里 🚕",
-      "desc": "搭乘計程車直達廣安里 (約 25 分鐘，行經廣安大橋欣賞夜景)。",
+      "desc": "採買完畢後搭乘計程車直達廣安里 (約 25 分鐘，行經廣安大橋欣賞夜景)。",
       "address": "부산 수영구 광안해변로278번길 42 (H Avenue Hotel)",
-      "note": "【交通】計程車直達廣安里 (預估車資 ₩15,000)。逛到想回去隨時可回飯店！",
+      "note": "【交通】建議計程車直達廣安里 (約 25 分鐘，預估車資 ₩15,000)。逛到想回去隨時可回飯店！",
       "mapLinkKakao": "https://map.kakao.com/link/search/부산 수영구 광안해변로278번길 42",
       "mapLinkNaver": "https://map.naver.com/v5/search/부산 수영구 광안해변로278번길 42",
       "estimatedCost": 15000,
@@ -498,12 +511,12 @@ const itineraryData = {
   "day4": [
     {
       "id": "d4-spot-1",
-      "timeStart": "08:40",
-      "timeEnd": "09:50",
+      "timeStart": "08:15",
+      "timeEnd": "09:25",
       "title": "早餐：大海鮑魚粥 (바다마루전복죽) 🥣",
-      "desc": "08:40 計程車出發 (15-20 分鐘)，享用整顆鮑魚熬煮的濃醇綠色鮑魚粥 전복죽 與鮑魚海鮮辣湯 전복해물뚝배기。",
+      "desc": "08:15–08:35 計程車出發 (車程約 15–20 分鐘)，08:35–09:25 享用整顆鮑魚熬煮的濃醇綠色鮑魚粥 전복죽 與鮑魚海鮮辣湯 전복해물뚝배기。",
       "address": "부산광역시 해운대구 달맞이길62번길 7",
-      "note": "【美食】使用新鮮鮑魚與濃醇鮑魚肝熬煮，鮮美滋補！",
+      "note": "【美食】使用新鮮鮑魚與濃醇鮑魚肝熬煮，鮮美滋補！08:15 出發、08:35–09:25 用餐。",
       "mapLinkKakao": "https://map.kakao.com/link/search/부산광역시 해운대구 달맞이길62번길 7",
       "mapLinkNaver": "https://map.naver.com/v5/search/부산광역시 해운대구 달맞이길62번길 7",
       "estimatedCost": 35000,
@@ -511,12 +524,12 @@ const itineraryData = {
     },
     {
       "id": "d4-spot-2",
-      "timeStart": "10:00",
+      "timeStart": "09:45",
       "timeEnd": "12:00",
       "title": "體驗：Skyline Luge 斜坡滑車 (2次滑車) 🏎️",
-      "desc": "搭計程車 (15-20 分鐘) 前往機張 Skyline Luge，搭纜車上山，駕駛無動力賽車從蜿蜒斜坡賽道俯衝疾馳！",
+      "desc": "09:25–09:45 搭計程車 (約 15–20 分鐘) 前往機張 Skyline Luge。09:45 提早抵達現場排隊換票，搭纜車上山，駕駛無動力賽車從蜿蜒斜坡賽道俯衝疾馳！",
       "address": "부산 기장군 기장읍 기장해안로 205",
-      "note": "【VBP 紫色景點】找 VBP/售票專用櫃檯出示 VBP QR Code 兌換實體票，換好票後再去排隊搭乘纜車上山。門票務必收好（每次玩掃 QR Code），自備拋棄式浴帽戴頭盔。",
+      "note": "【VBP 紫色景點】平日 (一～五) 營業時間 10:00－19:00。09:45 提早抵達找 VBP/售票專用櫃檯出示 VBP QR Code 兌換實體票，換好票後再去排隊搭乘纜車上山。門票務必收好（每次玩掃 QR Code），自備拋棄式浴帽戴頭盔。",
       "mapLinkKakao": "https://map.kakao.com/link/search/부산 기장군 기장읍 기장해안로 205",
       "mapLinkNaver": "https://map.naver.com/v5/search/부산 기장군 기장읍 기장해안로 205",
       "estimatedCost": 12000,
@@ -550,16 +563,23 @@ const itineraryData = {
     },
     {
       "id": "d4-spot-5",
-      "timeStart": "16:30",
+      "timeStart": "17:00",
       "timeEnd": "17:45",
-      "title": "漫步：海雲臺海水浴場 (해운대해수욕장) 🏖️",
-      "desc": "轉場回海雲台（計程車約 20-30 分鐘；或備案地鐵：機張市場步行 5 分鐘至機張站 → 搭東海線電鐵(往釜田方向) 4 站至 BEXCO 站(15分) → 轉乘地鐵 2 號線(往海雲台方向) 2 站至海雲台站(4分) → 5 號出口步行約 10 分鐘抵達沙灘），在海雲台沙灘散步吹海風。",
-      "address": "부산 해운대구 우동 (해운대해수욕장)",
-      "note": "【散步】海雲台站 5 號出口沿龜南路步行約 10 分鐘即達沙灘，夕陽時分漫步極為悠閒。",
-      "mapLinkKakao": "https://map.kakao.com/link/search/부산 해운대구 우동",
-      "mapLinkNaver": "https://map.naver.com/v5/search/부산 해운대구 우동",
-      "estimatedCost": 15000,
-      "costLabel": "回海雲台計程車資"
+      "title": "漫步與伴手禮：海雲臺海水浴場 ＆ Busan Bada Sand 🏖️🍪",
+      "desc": "轉場回海雲台（計程車約 20-30 分鐘；或備案地鐵：搭計程車回機張站(Gijang Station) → 搭東海線電鐵(往釜田方向) 4 站至 BEXCO 站(15分) → 轉乘地鐵 2 號線(往海雲台方向) 2 站至海雲台站(4分) → 5 號出口沿龜南路步行約 10 分鐘抵達沙灘）。在沙灘漫步吹海風，並前往海里團路採買人氣伴手禮 Busan Bada Sand！",
+      "addresses": [
+        {
+          "label": "海雲臺海水浴場 (해운대해수욕장)",
+          "address": "부산 해운대구 우동"
+        },
+        {
+          "label": "Busan Bada Sand 伴手禮 (부산바다샌드 11:00-19:00)",
+          "address": "부산 해운대구 우동1로38번가길 11 1층"
+        }
+      ],
+      "note": "【海里團路伴手禮】Busan Bada Sand（부산바다샌드，海雲台區佑洞1路38號街 11 1樓，營業時間 11:00~19:00），招牌蜂蜜焦糖奶油夾心餅乾，酥脆香濃！沙灘漫步與買伴手禮一氣呵成。",
+      "estimatedCost": 20000,
+      "costLabel": "Bada Sand 伴手禮與交通"
     },
     {
       "id": "d4-spot-6",
@@ -890,9 +910,10 @@ const shoppingGuideData = [
   {
     area: "海里團路 🛍️",
     badge: "Day 4 精緻選物與男女通用款",
-    desc: "老宅改建文青小店，步調悠閒，男女生可以一起逛！",
+    desc: "老宅改建文青小店，步調悠閒，男女生可以一起逛！必買超人氣伴手禮 Busan Bada Sand 奶油焦糖夾心餅乾。",
     female: [
-      { name: "Luft Haeundae / 獨立飾品店", tag: "精緻小眾", desc: "集合許多精緻韓系金屬飾品、手工包包與小眾質感女裝，風格溫柔簡約。" }
+      { name: "Luft Haeundae / 獨立飾品店", tag: "精緻小眾", desc: "集合許多精緻韓系金屬飾品、手工包包與小眾質感女裝，風格溫柔簡約。" },
+      { name: "Busan Bada Sand", tag: "人氣伴手禮", desc: "釜山代表性海沙奶油焦糖夾心餅（營業時間 11:00-19:00，佑洞1路38號街11號），招牌美味送禮首選！" }
     ],
     male: [
       { name: "日系/復古男女通用選品店", tag: "Unisex 文青款", desc: "海里團路多為男女通用（Unisex）風格，包含重磅古著 T-shirt、日系文青襯衫、帽子與帆布包，男女生可一起逛。" }
@@ -921,6 +942,7 @@ const travelPrepData = {
     rules: [
       "Olive Young 滿 3 萬韓元現場持護照退稅。",
       "單筆消費滿 15,000 韓元以上即可退稅（上限單筆 100 萬韓元，單次入境總額 500 萬韓元以內）。",
+      "廣安里 BLUE LAB 藥局（10:00-23:00，2F免費肌膚檢測）與西面짱藥局皆提供現場退稅。",
       "機場出境前至退稅機台掃描退稅單與護照領取退稅款。"
     ]
   },
