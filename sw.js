@@ -1,4 +1,4 @@
-const CACHE_NAME = 'busan-travel-v25';
+const CACHE_NAME = 'busan-travel-v26';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',

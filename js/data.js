@@ -1,5 +1,5 @@
 // =============================================================
-// data.js — 釜山旅遊特助：靜態資料 (2026/09/11 ~ 09/16 修改版20260830)
+// data.js — 釜山旅遊特助：靜態資料 (2026/09/11 ~ 09/16 修改版20260907)
 // 包含：hotelData（飯店）、itineraryData（6 天行程）、shoppingGuideData（買衣服指南）、travelPrepData（行前筆記）
 // =============================================================
 
@@ -183,33 +183,33 @@ const itineraryData = {
     {
       "id": "d2-spot-4",
       "timeStart": "12:40",
-      "timeEnd": "14:40",
-      "title": "景點：太宗台 ＋ Danubi 列車 🌲",
-      "desc": "搭計程車 (8-10 分鐘，₩5,000-6,000) 前往太宗台，遊覽展望台、影島燈塔、太宗寺。",
-      "address": "부산 영도구 전망로 24 (태종대)",
-      "note": "【體驗】Danubi 小火車成人來回 ₩4,000。若遇安全檢查暫停營運，改搭免費接駁巴士或健行（入口➔展望台➔燈塔）。",
-      "mapLinkKakao": "https://map.kakao.com/link/search/부산 영도구 전망로 24",
-      "mapLinkNaver": "https://map.naver.com/v5/search/부산 영도구 전망로 24",
-      "estimatedCost": 14000,
-      "costLabel": "計程車與太宗台門票"
+      "timeEnd": "14:00",
+      "title": "咖啡/景點：P.ARK 複合式海景 Cafe ☕",
+      "desc": "搭計程車 (3–5 分鐘，車資約 ₩4,500) 前往影島地標級海景咖啡廳，喝咖啡、拍巨大階梯面海造景！",
+      "address": "부산광역시 영도구 해양로199번길 180 (피아크)",
+      "note": "【影島地標】超大型複合式文化空間與海景咖啡廳，巨大的階梯式面海坐席與戶外露台視野遼闊，影島必訪拍照地標！",
+      "mapLinkKakao": "https://map.kakao.com/link/search/부산광역시 영도구 해양로199번길 180",
+      "mapLinkNaver": "https://map.naver.com/v5/search/부산광역시 영도구 해양로199번길 180",
+      "estimatedCost": 20000,
+      "costLabel": "計程車與咖啡點心費"
     },
     {
       "id": "d2-spot-5",
-      "timeStart": "15:00",
-      "timeEnd": "16:30",
+      "timeStart": "14:15",
+      "timeEnd": "15:30",
       "title": "景點：白淺灘文化村 (絕美海景步道) 🎨",
-      "desc": "搭計程車 (15-20 分鐘，₩9,000-11,000) 至白淺灘，沿著崖壁上的彩繪小巷散步，拍白牆藍海、絕美海景隧道與幾何階梯。",
+      "desc": "從 P.ARK 搭計程車 (10–12 分鐘，車資約 ₩6,500) 至白淺灘，沿著崖壁上的彩繪小巷散步，拍白牆藍海、絕美海景隧道與幾何階梯。",
       "address": "부산광역시 영도구 절영로 194 (흰여울문화마을)",
       "note": "【拍照】極像希臘聖托里尼的藍白彩繪村落，海岸隧道與幾何階梯是絕佳合照點！",
       "mapLinkKakao": "https://map.kakao.com/link/search/부산광역시 영도구 절영로 194",
       "mapLinkNaver": "https://map.naver.com/v5/search/부산광역시 영도구 절영로 194",
-      "estimatedCost": 10000,
-      "costLabel": "太宗台至白淺灘計程車"
+      "estimatedCost": 6500,
+      "costLabel": "P.ARK至白淺灘計程車"
     },
     {
       "id": "d2-spot-6",
-      "timeStart": "16:30",
-      "timeEnd": "17:00",
+      "timeStart": "15:30",
+      "timeEnd": "16:00",
       "title": "體驗：白淺灘 Footbath Cafe View 1號店 (海景足浴) ♨️",
       "desc": "享受 30 分鐘無敵海景自動氣泡足浴＋電動肩頸腰按摩器＋任選飲品一杯！",
       "address": "부산 영도구 흰여울길 152 2층 (족욕카페뷰 1호점)",
@@ -221,12 +221,12 @@ const itineraryData = {
     },
     {
       "id": "d2-spot-7",
-      "timeStart": "17:00",
-      "timeEnd": "17:35",
+      "timeStart": "16:10",
+      "timeEnd": "16:50",
       "title": "廣安里 Check-in：H Avenue Gwangalli Beach 🏨",
       "desc": "白淺灘叫計程車直達廣安里 H 大道飯店 (約 30-35 分鐘，連住 4 晚至 9/16)。",
       "address": "부산 수영구 광안해변로278번길 42 B동 9층",
-      "note": "【住宿】房間面海第一排！放好行李休整漫步廣安里沙灘。",
+      "note": "【住宿】房間面海第一排！辦理入住放好隨身行李。",
       "mapLinkKakao": "https://map.kakao.com/link/search/부산 수영구 광안해변로278번길 42",
       "mapLinkNaver": "https://map.naver.com/v5/search/부산 수영구 광안해변로278번길 42",
       "estimatedCost": 18000,
@@ -234,16 +234,38 @@ const itineraryData = {
     },
     {
       "id": "d2-spot-8",
-      "timeStart": "18:00",
-      "timeEnd": "20:00",
-      "title": "廣安里愜意時光 ＆ Millac the Market 複合商場 🛍️",
-      "desc": "去「水邊最高豬肉湯飯」抽號碼牌 (也可不抽) ➔ 步行至 Millac the Market 買小食逛街。",
-      "address": "부산 수영구 민락수변로 17번길 56 (밀락더마켓)",
-      "note": "【逛街與美食】大階梯面海設計極具現代感，裡面有文青設計店鋪及美味點心。",
-      "mapLinkKakao": "https://map.kakao.com/link/search/부산 수영구 민락수변로 17번길 56",
-      "mapLinkNaver": "https://map.naver.com/v5/search/부산 수영구 민락수변로 17번길 56",
-      "estimatedCost": 10000,
-      "costLabel": "Millac Market 點心小食"
+      "timeStart": "16:50",
+      "timeEnd": "17:20",
+      "title": "廣安里傍晚漫步：BLUE LAB 藥局 ＆ Podium Dive 複合空間 🎨",
+      "desc": "Check-in 後稍作放鬆，可前往 BLUE LAB 藥局（免費肌膚檢測/現場退稅），或探索三層樓複合文化空間 Podium Dive（展覽、書店與文創小物）。",
+      "addresses": [
+        {
+          "label": "BLUE LAB 藥局 (블루랩약국 / 營業至 23:00)",
+          "address": "부산 수영구 남천바다로 38 1층, 2층"
+        },
+        {
+          "label": "Podium Dive (포디움 다이브 / 展覽書店文創小物)",
+          "address": "부산 수영구 광안해변로 255-1"
+        }
+      ],
+      "note": "【悠閒漫步】BLUE LAB 藥局 2F 提供專業肌膚檢測與現場退稅；Podium Dive 則集合了設計選書與美感生活選物，步行即可到達。",
+      "mapLinkKakao": "https://map.kakao.com/link/search/부산 수영구 남천바다로 38",
+      "mapLinkNaver": "https://map.naver.com/v5/search/부산 수영구 남천바다로 38",
+      "estimatedCost": 0,
+      "costLabel": "廣安里漫步巡禮"
+    },
+    {
+      "id": "d2-spot-8-1",
+      "timeStart": "17:30",
+      "timeEnd": "19:30",
+      "title": "晚餐：平和金海後臀肉 廣安里店 (평화김해뒷고기) 🥩",
+      "desc": "在地超人氣平價炭火烤後臀肉！香氣四溢、外脆內嫩，搭配大蔥與豆芽泡菜，在無人機秀前大快朵頤。",
+      "address": "부산 수영구 민락수변로 7 (평화김해뒷고기 광안리점)",
+      "note": "【美食推薦】超高 CP 值人氣排隊烤肉名店！後臀肉（뒷고기）肉質厚實彈牙多汁，專人桌邊炙烤，無人機燈光秀前先享用豐盛晚餐！",
+      "mapLinkKakao": "https://map.kakao.com/link/search/부산 수영구 민락수변로 7",
+      "mapLinkNaver": "https://map.naver.com/v5/search/부산 수영구 민락수변로 7",
+      "estimatedCost": 35000,
+      "costLabel": "平和金海烤肉晚餐費"
     },
     {
       "id": "d2-spot-9",
@@ -262,14 +284,23 @@ const itineraryData = {
       "id": "d2-spot-10",
       "timeStart": "20:30",
       "timeEnd": "22:00",
-      "title": "晚餐：水邊最高豬肉湯飯 廣安店 (수변최고돼지국밥 광안점) 🍲",
-      "desc": "享用釜山豬肉湯飯排名第一名名店！鮮美濃郁無腥味（近廣安海灘）。",
-      "address": "부산 수영구 광안로 63",
-      "note": "【美食】加入韭菜、蝦醬調味，搭配金黃酥脆的抗生素豬五花，湯頭濃郁令人回味無窮。官網：http://www.xn--299amk01o1njbwar8ud2ne5g.kr/main",
+      "title": "宵夜 / 點心：水邊最高豬肉湯飯 或 Millac the Market 買小食 🍲🛍️",
+      "desc": "看完無人機燈光秀後，若想吃宵夜可前往水邊最高豬肉湯飯，或步行至 Millac the Market 買點心小食邊看夜景邊享用。",
+      "addresses": [
+        {
+          "label": "水邊最高豬肉湯飯 廣安店 (수변최고돼지국밥)",
+          "address": "부산 수영구 광안로 63"
+        },
+        {
+          "label": "Millac the Market (밀락더마켓 / 營業至 24:00)",
+          "address": "부산 수영구 민락수변로 17번길 56"
+        }
+      ],
+      "note": "【宵夜備案】水邊最高豬肉湯飯湯頭濃郁無腥味；Millac the Market 複合商場夜間氛圍絕佳，階梯看海買小點心很舒服！",
       "mapLinkKakao": "https://map.kakao.com/link/search/부산 수영구 광안로 63",
       "mapLinkNaver": "https://map.naver.com/v5/search/부산 수영구 광안로 63",
-      "estimatedCost": 24000,
-      "costLabel": "豬肉湯飯晚餐費"
+      "estimatedCost": 20000,
+      "costLabel": "深夜宵夜點心費"
     }
   ],
   "day3": [
@@ -529,7 +560,7 @@ const itineraryData = {
       "title": "體驗：Skyline Luge 斜坡滑車 (2次滑車) 🏎️",
       "desc": "09:25–09:45 搭計程車 (約 15–20 分鐘) 前往機張 Skyline Luge。09:45 提早抵達現場排隊換票，搭纜車上山，駕駛無動力賽車從蜿蜒斜坡賽道俯衝疾馳！",
       "address": "부산 기장군 기장읍 기장해안로 205",
-      "note": "【VBP 紫色景點】平日 (一～五) 營業時間 10:00－19:00。09:45 提早抵達找 VBP/售票專用櫃檯出示 VBP QR Code 兌換實體票，換好票後再去排隊搭乘纜車上山。門票務必收好（每次玩掃 QR Code），自備拋棄式浴帽戴頭盔。",
+      "note": "【VBP 紫色景點】平日 (一～五) 營業時間 10:00－19:00。09:45 提早抵達找 VBP/售票專用櫃檯出示 VBP QR Code 兌換實體票，換好票後再去排隊搭乘纜車上山。門票務必收好（每次玩掃 QR Code），自備拋棄式浴帽戴頭盔。【備案小確幸】若時間充裕，可順道前往「釜山樂天 Premium Outlets 東釜山店 (機張郡機張海岸路 147 號)」的 Olive Young 出示 Klook 條碼兌換迎賓禮！",
       "mapLinkKakao": "https://map.kakao.com/link/search/부산 기장군 기장읍 기장해안로 205",
       "mapLinkNaver": "https://map.naver.com/v5/search/부산 기장군 기장읍 기장해안로 205",
       "estimatedCost": 12000,
@@ -562,29 +593,35 @@ const itineraryData = {
       "costLabel": "計程車與 Peak Square 咖啡點心"
     },
     {
-      "id": "d4-spot-5",
+      "id": "d4-spot-5-1",
       "timeStart": "17:00",
-      "timeEnd": "17:45",
-      "title": "漫步與伴手禮：海雲臺海水浴場 ＆ Busan Bada Sand 🏖️🍪",
-      "desc": "轉場回海雲台（計程車約 20-30 分鐘；或備案地鐵：搭計程車回機張站(Gijang Station) → 搭東海線電鐵(往釜田方向) 4 站至 BEXCO 站(15分) → 轉乘地鐵 2 號線(往海雲台方向) 2 站至海雲台站(4分) → 5 號出口沿龜南路步行約 10 分鐘抵達沙灘）。在沙灘漫步吹海風，並前往海里團路採買人氣伴手禮 Busan Bada Sand！",
-      "addresses": [
-        {
-          "label": "海雲臺海水浴場 (해운대해수욕장)",
-          "address": "부산 해운대구 우동"
-        },
-        {
-          "label": "Busan Bada Sand 伴手禮 (부산바다샌드 11:00-19:00)",
-          "address": "부산 해운대구 우동1로38번가길 11 1층"
-        }
-      ],
-      "note": "【海里團路伴手禮】Busan Bada Sand（부산바다샌드，海雲台區佑洞1路38號街 11 1樓，營業時間 11:00~19:00），招牌蜂蜜焦糖奶油夾心餅乾，酥脆香濃！沙灘漫步與買伴手禮一氣呵成。",
-      "estimatedCost": 20000,
-      "costLabel": "Bada Sand 伴手禮與交通"
+      "timeEnd": "18:00",
+      "title": "人氣排隊甜點：老虎冰淇淋麻糬 (호랑이 젤라떡) 🍧",
+      "desc": "搭計程車 (約 20–25 分鐘，車資約 ₩12,000–₩15,000) 返回海雲台尾浦。朝聖超人氣現做義式冰淇淋麻糬大福，皮薄餡滿、外 Q 內綿！",
+      "address": "부산광역시 해운대구 달맞이길62번길 38 115~116호 (호랑이젤라떡)",
+      "note": "【排隊名店須知】每週二公休，營業時間 11:00~22:00 (售完為止)。以盒裝形式販售 (4 顆 ₩18,000、6 顆 ₩25,000、9 顆 ₩36,000)，附專用保冷保溫箱。7 種口味自由搭配：烤開心果、有機濟州抹茶、燕麥優格、海雲台粉紅鹽、草莓巧克力脆片、杏仁薄荷巧脆、瑞山甘苔焦糖。流程：點餐 ➔ 付款 (僅限信用卡) ➔ 等待 ➔ 取餐。",
+      "mapLinkKakao": "https://map.kakao.com/link/search/부산광역시 해운대구 달맞이길62번길 38",
+      "mapLinkNaver": "https://map.naver.com/v5/search/부산광역시 해운대구 달맞이길62번길 38",
+      "estimatedCost": 25000,
+      "costLabel": "老虎冰淇淋麻糬盒裝"
+    },
+    {
+      "id": "d4-spot-5-2",
+      "timeStart": "18:00",
+      "timeEnd": "19:00",
+      "title": "伴手禮採買：海里團路 ＆ Busan Bada Sand 🍪",
+      "desc": "搭計程車 (約 5–7 分鐘) 直達海里團路，採買營業至 19:00 的海苔焦糖奶油夾心餅乾，漫步文青老宅街區。",
+      "address": "부산 해운대구 우동1로38번가길 11 1층 (부산바다샌드)",
+      "note": "【海里團路伴手禮】店名：Busan Bada Sand (부산바다샌드)，營業時間 11:00~19:00。招牌手工夾心酥餅，香濃酥脆！海里團路周邊亦有許多精緻男女選物小店可逛。",
+      "mapLinkKakao": "https://map.kakao.com/link/search/부산 해운대구 우동1로38번가길 11",
+      "mapLinkNaver": "https://map.naver.com/v5/search/부산 해운대구 우동1로38번가길 11",
+      "estimatedCost": 17500,
+      "costLabel": "Bada Sand 伴手禮費"
     },
     {
       "id": "d4-spot-6",
-      "timeStart": "17:45",
-      "timeEnd": "20:00",
+      "timeStart": "19:00",
+      "timeEnd": "21:00",
       "title": "晚餐：海雲台市場盲鰻 或 名品海雲台傳聞中蔘雞湯 🍲",
       "desc": "享用在地炭火香辣盲鰻或濃醇滋補傳聞中蔘雞湯，用餐後可接續逛市場與周邊 Olive Young。",
       "addresses": [
@@ -603,8 +640,8 @@ const itineraryData = {
     },
     {
       "id": "d4-spot-7",
-      "timeStart": "20:10",
-      "timeEnd": "20:30",
+      "timeStart": "21:00",
+      "timeEnd": "21:30",
       "title": "夜景：The Bay 101 (더베이101) 🌃",
       "desc": "搭計程車 5 分鐘 (₩4,000-5,000) 或散步 15-20 分鐘至 The Bay 101 拍攝摩天大樓海面倒影夢幻夜景！",
       "address": "부산광역시 해운대구 동백로 52",
@@ -616,8 +653,8 @@ const itineraryData = {
     },
     {
       "id": "d4-spot-8",
-      "timeStart": "20:30",
-      "timeEnd": "21:00",
+      "timeStart": "21:30",
+      "timeEnd": "22:00",
       "title": "回程：海雲台 ➔ 廣安里住宿 🚕",
       "desc": "返回廣安里 H Avenue Hotel 休息。",
       "address": "부산 수영구 광안해변로278번길 42",
@@ -631,12 +668,12 @@ const itineraryData = {
   "day5": [
     {
       "id": "d5-spot-1",
-      "timeStart": "08:15",
-      "timeEnd": "08:40",
+      "timeStart": "08:00",
+      "timeEnd": "08:25",
       "title": "轉場：廣安里 ➔ 尾浦車站 🚕",
-      "desc": "搭計程車前往海雲台藍線公園尾浦車站 (約 20-25 分鐘)。",
+      "desc": "08:00 提前搭計程車出發前往海雲台藍線公園尾浦車站 (約 20-25 分鐘，約 08:25 抵達)。",
       "address": "부산광역시 해운대구 달맞이길62번길 13 (尾浦站)",
-      "note": "【交通】計程車前往尾浦站，建議於預約時間前 15 分鐘抵達報到。",
+      "note": "【交通提醒】天空膠囊列車已預約 09:00 發車，務必於發車前 15–20 分鐘 (08:40–08:45) 抵達現場排隊取票換票！",
       "mapLinkKakao": "https://map.kakao.com/link/search/부산광역시 해운대구 달맞이길62번길 13",
       "mapLinkNaver": "https://map.naver.com/v5/search/부산광역시 해운대구 달맞이길62번길 13",
       "estimatedCost": 12000,
