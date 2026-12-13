@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>釜山旅遊特助 ⇄ 即時匯率與行程規劃</title>
+  <title>2027 釜山 6 人旅遊特助 ⇄ 即時匯率與行程規劃</title>
   <!-- Custom CSS Design System -->
   <link rel="stylesheet" href="index.css">
   <!-- FontAwesome for icons -->
@@ -14,7 +14,7 @@
   <!-- PWA & iOS Mobile Capability -->
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="釜山旅遊特助">
+  <meta name="apple-mobile-web-app-title" content="2027釜山6人旅遊特助">
   <meta name="theme-color" content="#0ea5e9">
 </head>
 <body>
@@ -25,7 +25,7 @@
       <div class="auth-icon-circle">
         <i class="fa-solid fa-shield-halved"></i>
       </div>
-      <h2 class="auth-title">釜山旅遊特助</h2>
+      <h2 class="auth-title">2027 釜山 6 人旅遊特助</h2>
       <p class="auth-subtitle">私人行程存取保護，請輸入通關密碼</p>
 
       <form id="auth-form" onsubmit="handleAuthSubmit(event)">
@@ -65,12 +65,12 @@
     <!-- Header -->
     <header class="app-header">
       <div class="header-top-row">
-        <h1>釜山旅遊特助 🇰🇷</h1>
+        <h1>2027 釜山 6 人旅遊特助 🇰🇷</h1>
         <button id="lock-app-btn" onclick="lockApp()" class="lock-app-btn" title="鎖定行程">
           <i class="fa-solid fa-lock"></i>
         </button>
       </div>
-      <p>您的專屬匯率換算與一日行程導航神器</p>
+      <p>您的專屬匯率換算與 5 天 4 夜一日行程導航神器</p>
       
       <!-- Quick Info Rate Tag -->
       <div id="rate-status" class="rate-banner">
@@ -178,7 +178,7 @@
             <span>KRW</span>
           </div>
           <p style="font-size: 0.65rem; color: var(--text-muted); line-height: 1.4;">
-            提示：釜山民間換錢所（如西面那英、金海機場 MONEY BOX）匯率通常優於刷卡。您可以手動輸入實際換到的匯率，讓計算更精準！
+            提示：金海機場 MONEY BOX 換匯匯率通常優於刷卡。您可以手動輸入實際換到的匯率，讓計算更精準！
           </p>
         </div>
       </details>
@@ -214,19 +214,33 @@
     <!-- ================= TAB 2: ITINERARY PLANNER ================= -->
     <main id="content-itinerary" class="tab-content">
       
+      <!-- Plan Switcher (方案 A / B / B+) -->
+      <section class="plan-selector-panel">
+        <div class="plan-selector-header">
+          <span class="plan-selector-label">
+            <i class="fa-solid fa-route"></i> 行程方案：
+          </span>
+        </div>
+        <div class="plan-btn-group">
+          <button id="plan-a-btn" class="plan-btn active" onclick="switchPlan('A')">方案 A</button>
+          <button id="plan-b-btn" class="plan-btn" onclick="switchPlan('B')">方案 B</button>
+          <button id="plan-bplus-btn" class="plan-btn" onclick="switchPlan('B+')">方案 B+</button>
+        </div>
+        <p class="plan-desc" id="plan-desc">原方案：Day3 海雲台（鮑魚粥／海岸列車／刀削麵／韓牛醬蟹）、Day4 Spa Land。</p>
+      </section>
+
       <!-- Day Selector Dropdown Bar -->
       <section class="day-selector-panel">
         <div class="day-selector-header">
           <label for="day-select-dropdown" class="day-selector-label">
-            <i class="fa-solid fa-calendar-days"></i> 選擇釜山行程天數 (9/11 ~ 9/16):
+            <i class="fa-solid fa-calendar-days"></i> 選擇釜山行程天數 (Day 1 ~ Day 5):
           </label>
           <select id="day-select-dropdown" onchange="switchDay(this.value)" class="day-select-dropdown">
-            <option value="day1">9/11 (週五) Day 1</option>
-            <option value="day2">9/12 (週六) Day 2</option>
-            <option value="day3" selected>9/13 (週日) Day 3</option>
-            <option value="day4">9/14 (週一) Day 4</option>
-            <option value="day5">9/15 (週二) Day 5</option>
-            <option value="day6">9/16 (週三) Day 6</option>
+            <option value="day1" selected>Day 1 抵達・廣安里・Olive Young・豬肉湯飯</option>
+            <option value="day2">Day 2 南浦洞・國際市場・松島海上纜車</option>
+            <option value="day3">Day 3 海雲台・海岸列車・韓牛醬蟹</option>
+            <option value="day4">Day 4 Spa Land・無人機・民樂酒吧</option>
+            <option value="day5">Day 5 返台</option>
           </select>
         </div>
       </section>
@@ -312,18 +326,18 @@
       <!-- Collapsible 6-Day Accumulated Budget Dashboard -->
       <details class="total-budget-details">
         <summary class="total-budget-summary">
-          <span><i class="fa-solid fa-calculator"></i> 📊 查看 6 天整趟旅程累積總帳本</span>
+          <span><i class="fa-solid fa-calculator"></i> 📊 查看 5 天整趟旅程累積總帳本</span>
           <i class="fa-solid fa-chevron-down"></i>
         </summary>
         <div class="total-budget-content">
           <div class="budget-grid">
             <div class="budget-stat">
-              <span class="budget-stat-label">6天 總預算</span>
+              <span class="budget-stat-label">5天 總預算</span>
               <span id="trip-estimated" class="budget-stat-val krw">₩ 0</span>
               <span id="trip-estimated-twd" class="budget-stat-label" style="margin-top: 0.1rem;">(NT$ 0)</span>
             </div>
             <div class="budget-stat">
-              <span class="budget-stat-label">6天 累積實際花費</span>
+              <span class="budget-stat-label">5天 累積實際花費</span>
               <span id="trip-actual" class="budget-stat-val twd">₩ 0</span>
               <span id="trip-actual-twd" class="budget-stat-label" style="margin-top: 0.1rem; color: var(--secondary-color); font-weight: 700;">(NT$ 0)</span>
             </div>
@@ -339,8 +353,8 @@
         
         <!-- Header Banner -->
         <div class="guide-banner">
-          <h3><i class="fa-solid fa-shirt"></i> 釜山逛街買衣服＆行前指南</h3>
-          <p>匯整男女生必逛熱門品牌、退稅須知、換匯據點與票券重點整理！</p>
+          <h3><i class="fa-solid fa-shirt"></i> 釜山逛街＆行前指南</h3>
+          <p>匯整本次旅費概覽、必逛商圈、退稅須知與換匯據點重點整理！</p>
         </div>
 
         <!-- Section: Shopping Areas & Brands -->
@@ -355,11 +369,11 @@
           </div>
 
           <div class="prep-box">
-            <div class="prep-box-title"><i class="fa-solid fa-ticket"></i> VBP BIG 5 數位版 Pass</div>
+            <div class="prep-box-title"><i class="fa-solid fa-sack-dollar"></i> 本趟旅費概覽 (6 人)</div>
             <ul>
-              <li><strong>紫色景點 (2)</strong>：Club D Oasis 汗蒸幕 (4小時)、Skyline Luge 斜坡滑車 (2次)。</li>
-              <li><strong>藍色景點 (3)</strong>：甘川洞手翻書 Flipbook Studio、松島海上纜車 (來回)、海岸列車 (青沙浦➔尾浦)。</li>
-              <li>出發前先綁定 Visit Busan Pass App，進景點直接掃描手機 QR Code。</li>
+              <li><strong>機票</strong>：每人 NT$ 11,482（已購）。</li>
+              <li><strong>住宿</strong>：廣安裡民宿 4 晚，總價 NT$ 26,545（每人 NT$ 4,424）。</li>
+              <li><strong>車資</strong>：6 人全程約 NT$ 8,000（計程車與交通分攤）。</li>
             </ul>
           </div>
 
@@ -367,8 +381,7 @@
             <div class="prep-box-title"><i class="fa-solid fa-money-bill-wave"></i> 換匯與現鈔推薦</div>
             <ul>
               <li><strong>金海機場 MONEY BOX</strong>：國際航廈 3 號出口對面輕軌站 1 樓驗票口前，匯率極佳。</li>
-              <li><strong>西面那英換錢所</strong>：西面站 7 號出口步行 2-3 分鐘（服飾雜貨店內），營業時間 09:00-20:00。</li>
-              <li>隨身預備約 ₩50,000 ~ ₩100,000 韓元現金儲值交通卡或小吃攤。</li>
+              <li>隨身預備約 ₩50,000 ~ ₩100,000 韓元現金，儲值交通卡或小吃攤。</li>
             </ul>
           </div>
 
@@ -377,7 +390,7 @@
             <ul>
               <li>Olive Young 滿 3 萬韓元持護照現場直接退稅。</li>
               <li>單筆消費滿 15,000 韓元以上即可退稅（上限單筆 100 萬韓元）。</li>
-              <li>廣安里 BLUE LAB 藥局（10:00-23:00，2F免費肌膚檢測）與西面짱藥局支援現場退稅。</li>
+              <li>廣安里 BLUE LAB 藥局（10:00-23:00，2F免費肌膚檢測）支援現場退稅。</li>
             </ul>
           </div>
 

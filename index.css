@@ -466,6 +466,62 @@ body {
   background: var(--white);
 }
 
+/* ================= PLAN SELECTOR (方案 A / B / B+) ================= */
+.plan-selector-panel {
+  background: linear-gradient(135deg, #f0f9ff 0%, #eef2ff 100%);
+  border: 1px solid #bfdbfe;
+  border-radius: var(--radius-lg);
+  padding: 0.85rem 1rem;
+  margin-bottom: 1.15rem;
+  box-shadow: var(--shadow-sm);
+}
+.plan-selector-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+.plan-selector-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.plan-btn-group {
+  display: flex;
+  gap: 0.5rem;
+}
+.plan-btn {
+  flex: 1;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: var(--text-muted);
+  padding: 0.55rem 0.5rem;
+  border-radius: var(--radius-md);
+  font-size: 0.82rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+}
+.plan-btn:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+  transform: translateY(-1px);
+}
+.plan-btn.active {
+  background: var(--primary-gradient);
+  border-color: transparent;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+.plan-desc {
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+  margin-top: 0.5rem;
+}
+
 /* ================= HOTEL CARD (EXACT ORIGINAL UX TEMPLATE) ================= */
 .hotel-card {
   background: #eff6ff;

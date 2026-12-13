@@ -4,7 +4,8 @@
 // =============================================================
 
 // Current Selected Day State
-let currentDay = 'day3';
+let currentDay = 'day1';
+let currentPlan = 'A';
 
 // User State (must be declared before DOMContentLoaded runs, so renderItinerary() never gets a ReferenceError)
 let userExpenses = {};
@@ -114,7 +115,8 @@ window.addEventListener('DOMContentLoaded', () => {
   // 2. Fetch Currency Rate
   fetchLatestRate();
 
-  // 3. Render Hotel Card, Schedule & Shopping Guide
+  // 3. Apply saved plan UI state, render Hotel Card, Schedule & Shopping Guide
+  updatePlanUI();
   renderHotelCard();
   renderItinerary();
   renderShoppingGuide();
@@ -137,6 +139,14 @@ window.addEventListener('DOMContentLoaded', () => {
 // Load Local Storage State
 function loadSavedState() {
   try {
+    // Load selected plan first (so itineraryData points to the correct plan)
+    const savedPlan = localStorage.getItem('busan_current_plan');
+    if (savedPlan && plansData && plansData[savedPlan]) {
+      currentPlan = savedPlan;
+    }
+    hotelData = plansData[currentPlan].hotel;
+    itineraryData = plansData[currentPlan].itinerary;
+
     const savedDay = localStorage.getItem('busan_current_day');
     if (savedDay && itineraryData[savedDay]) {
       currentDay = savedDay;
@@ -174,6 +184,48 @@ function switchDay(dayKey) {
   renderHotelCard();
   renderItinerary();
   updateTimelineStates();
+}
+
+// Switch Itinerary Plan (方案 A / B / B+)
+function switchPlan(planKey) {
+  if (!plansData || !plansData[planKey]) return;
+  currentPlan = planKey;
+  hotelData = plansData[planKey].hotel;
+  itineraryData = plansData[planKey].itinerary;
+  localStorage.setItem('busan_current_plan', planKey);
+
+  updatePlanUI();
+  renderHotelCard();
+  renderItinerary();
+  updateTimelineStates();
+}
+
+// Update plan selector buttons + description + day dropdown labels
+function updatePlanUI() {
+  const plan = plansData && plansData[currentPlan];
+
+  // Plan buttons active state
+  const btnIds = { 'A': 'plan-a-btn', 'B': 'plan-b-btn', 'B+': 'plan-bplus-btn' };
+  Object.keys(btnIds).forEach(key => {
+    const btn = document.getElementById(btnIds[key]);
+    if (btn) btn.classList.toggle('active', key === currentPlan);
+  });
+
+  // Plan description text
+  const descEl = document.getElementById('plan-desc');
+  if (descEl && plan) descEl.innerText = plan.desc || '';
+
+  // Day selector labels
+  updateDaySelector();
+}
+
+// Update day dropdown option labels according to current plan
+function updateDaySelector() {
+  const labels = (plansData[currentPlan] && plansData[currentPlan].dayLabels) || {};
+  Object.keys(labels).forEach(dayKey => {
+    const opt = document.querySelector('#day-select-dropdown option[value="' + dayKey + '"]');
+    if (opt && labels[dayKey]) opt.textContent = labels[dayKey];
+  });
 }
 
 // Render Hotel Accommodation Card
@@ -646,7 +698,7 @@ function updateAllExpensesUI() {
   });
 }
 
-// Aggregate budgets vs spent totals (for currentDay AND for entire 6-day trip)
+// Aggregate budgets vs spent totals (for currentDay AND for entire 5-day trip)
 function recalculateTotals() {
   // 1. Current Day Totals
   const currentList = itineraryData[currentDay] || [];
@@ -690,7 +742,7 @@ function recalculateTotals() {
     }
   }
 
-  // 2. 6-Day Entire Trip Totals
+  // 2. 5-Day Entire Trip Totals
   let tripEstKrw = 0;
   let tripActKrw = 0;
 
